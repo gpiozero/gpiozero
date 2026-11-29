@@ -16,11 +16,7 @@ from time import time, sleep
 from math import isclose
 from unittest import mock
 
-# NOTE: Remove try when compatibility moves beyond Python 3.10
-try:
-    from importlib_metadata import entry_points
-except ImportError:
-    from importlib.metadata import entry_points
+from importlib.metadata import entry_points
 
 import pytest
 

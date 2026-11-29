@@ -16,11 +16,7 @@ from time import sleep, monotonic
 from threading import Thread, Event
 from math import isclose
 
-# NOTE: Remove try when compatibility moves beyond Python 3.10
-try:
-    from importlib_metadata import entry_points
-except ImportError:
-    from importlib.metadata import entry_points
+from importlib.metadata import entry_points
 
 from ..exc import (
     PinPWMUnsupported,
