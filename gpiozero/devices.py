@@ -17,11 +17,7 @@ from collections import namedtuple
 from itertools import chain
 from types import FunctionType
 
-# NOTE: Remove try when compatibility moves beyond Python 3.10
-try:
-    from importlib_metadata import entry_points
-except ImportError:
-    from importlib.metadata import entry_points
+from importlib.metadata import entry_points
 
 from .threads import _threads_shutdown
 from .mixins import (
