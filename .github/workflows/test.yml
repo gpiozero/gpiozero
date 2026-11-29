@@ -30,6 +30,9 @@ jobs:
           - os: ubuntu-24.04
             python: "3.14"
             experimental: false
+          - os: ubuntu-24.04
+            python: "3.15"
+            experimental: true
 
     runs-on: ${{ matrix.os }}
     continue-on-error: ${{ matrix.experimental }}
